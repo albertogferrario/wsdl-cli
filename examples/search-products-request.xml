@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SearchProducts xmlns="http://example.com/productservice">
+    <SearchCriteria>
+        <Keywords>laptop computer</Keywords>
+        <Category>Electronics</Category>
+        <MinPrice>500.00</MinPrice>
+        <MaxPrice>2000.00</MaxPrice>
+        <InStock>true</InStock>
+    </SearchCriteria>
+    <Pagination>
+        <PageNumber>1</PageNumber>
+        <PageSize>20</PageSize>
+    </Pagination>
+</SearchProducts>
